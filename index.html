@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GameArena</title>
+
+    <!-- Bootstrap + Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar navbar-expand-lg navbar-dark ga-navbar">
+        <div class="container">
+            <a class="navbar-brand ga-brand" href="#home">
+                <i class="bi bi-controller"></i> GameArena
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#games">OUR GAMES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#what-we-do">What We Do</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Team-section">Our Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Contact-section">Contact Us</a></li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-3">
+                    <button class="ga-icon-btn" aria-label="Notifications"><i class="bi bi-bell"></i></button>
+                    <button class="ga-icon-btn" aria-label="Messages"><i class="bi bi-chat-square"></i></button>
+                    <a href="#" class="btn ga-btn-primary">Sign In</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <header class="ga-hero" id="home">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <!-- Text -->
+                <div class="col-lg-6">
+                    <h1 class="ga-title">
+                        The Ultimate
+                        <span class="ga-accent d-block">Gaming</span>
+                        Experience
+                    </h1>
+
+                    <p class="ga-lead">
+                        Join millions of gamers worldwide in the most competitive eSports
+                        tournaments. Experience next-level gaming with cutting-edge
+                        technology and endless possibilities.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#" class="btn ga-btn-primary ga-btn-lg">Start Gaming Now</a>
+                        <a href="#" class="btn ga-btn-outline ga-btn-lg">Watch Tournaments</a>
+                    </div>
+                </div>
+
+                <!-- Image + stat card -->
+                <div class="col-lg-6">
+                    <div class="ga-visual">
+                        <img src="image/hero-img.png" alt="Gaming setup with three monitors and purple lighting"
+                            class="ga-visual-img">
+
+                        <div class="ga-stat">
+                            <i class="bi bi-trophy-fill"></i>
+                            <div>
+                                <small>Active Players</small>
+                                <strong>2.5M+</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+
+    <!-- ========== OUR LATEST GAMES ========== -->
+    <section class="ga-games" id="games">
+        <div class="container">
+            <p class="ga-eyebrow">OUR GAMES</p>
+            <h2 class="ga-section-title">Our Latest Games</h2>
+
+            <div id="gamesCarousel" class="carousel slide" data-bs-wrap="false" data-bs-touch="true">
+                <div class="carousel-inner">
+
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row g-3">
+                            <div class="col-4">
+                                <button type="button" class="game-card" aria-expanded="false">
+                                    <img src="image/latest-games-1.png" alt="Alien Companions">
+                                    <span class="game-info">
+                                        <span class="game-tags"><span>Adventure</span><span>Multiplayer</span></span>
+                                        <span class="game-title">Alien Companions</span>
+                                    </span>
+                                </button>
+                            </div>
+                            <div class="col-4">
+                                <button type="button" class="game-card" aria-expanded="false">
+                                    <img src="image/latest-games-2.png" alt="Cyber Run 2099">
+                                    <span class="game-info">
+                                        <span class="game-tags"><span>Racing</span><span>Sci-Fi</span></span>
+                                        <span class="game-title">Cyber Run 2099</span>
+                                    </span>
+                                </button>
+                            </div>
+                            <div class="col-4">
+                                <button type="button" class="game-card" aria-expanded="false">
+                                    <img src="image/latest-games-3.png" alt="The Legend of Zelda: Tears of the Kingdom">
+                                    <span class="game-info">
+                                        <span class="game-tags"><span>Action</span><span>GeForce</span></span>
+                                        <span class="game-title">The Legend of Zelda: Tears of the Kingdom</span>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row g-3">
+                            <div class="col-4">
+                                <button type="button" class="game-card" aria-expanded="false">
+                                    <img src="image/latest-games-4.png" alt="Aetheria Chronicles">
+                                    <span class="game-info">
+                                        <span class="game-tags"><span>RPG</span><span>Fantasy</span></span>
+                                        <span class="game-title">Aetheria Chronicles</span>
+                                    </span>
+                                </button>
+                            </div>
+                            <div class="col-4">
+                                <button type="button" class="game-card" aria-expanded="false">
+                                    <img src="image/latest-games-5.png" alt="Warfront Protocol">
+                                    <span class="game-info">
+                                        <span class="game-tags"><span>Shooter</span><span>Co-op</span></span>
+                                        <span class="game-title">Warfront Protocol</span>
+                                    </span>
+                                </button>
+                            </div>
+                            <div class="col-4">
+                                <button type="button" class="game-card" aria-expanded="false">
+                                    <img src="image/latest-games-6.png" alt="Shot Striker">
+                                    <span class="game-info">
+                                        <span class="game-tags"><span>Football</span><span>Fantasy</span></span>
+                                        <span class="game-title">Shot Striker</span>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <div class="row g-3">
+                            <div class="col-4">
+                                <button type="button" class="game-card" aria-expanded="false">
+                                    <img src="image/latest-games-7.png" alt="Epic Gaming League">
+                                    <span class="game-info">
+                                        <span class="game-tags"><span>Sports</span><span>League</span></span>
+                                        <span class="game-title">Epic Gaming League</span>
+                                    </span>
+                                </button>
+                            </div>
+                            <div class="col-4">
+                                <button type="button" class="game-card" aria-expanded="false">
+                                    <img src="image/latest-games-8.png" alt="Barren alien worlds">
+                                    <span class="game-info">
+                                        <span class="game-tags"><span>Space</span><span>Exploration</span></span>
+                                        <span class="game-title">Barren alien worlds</span>
+                                    </span>
+                                </button>
+                            </div>
+                            <div class="col-4">
+                                <button type="button" class="game-card" aria-expanded="false">
+                                    <img src="image/latest-games-9.png" alt="Cloveland Quest">
+                                    <span class="game-info">
+                                        <span class="game-tags"><span>Action</span><span>Futuristic</span></span>
+                                        <span class="game-title">Cloveland Quest</span>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="ga-games-controls">
+                <button class="ga-arrow" id="gamesPrev" type="button" data-bs-target="#gamesCarousel"
+                    data-bs-slide="prev" aria-label="Previous games">
+                    <i class="bi bi-arrow-left"></i>
+                </button>
+                <button class="ga-arrow" id="gamesNext" type="button" data-bs-target="#gamesCarousel"
+                    data-bs-slide="next" aria-label="Next games">
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+                <a href="#" class="btn ga-btn-outline ga-btn-sm">VIEW ALL GAMES</a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+<section id="what-we-do" class="what-we-do py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <span class="eyebrow">What we do</span>
+      <h2 class="title">
+        More Than Just Games<br>
+        We Build <span class="hl">Interactive</span> Journeys
+      </h2>
+    </div>
+
+  
+    <div class="services">
+
+      <input type="radio" name="service" id="s1" class="service-input">
+      <label for="s1" class="service-card">
+        <span class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <span class="service-name">PC Game<br>Development</span>
+      </label>
+
+      <input type="radio" name="service" id="s2" class="service-input">
+      <label for="s2" class="service-card">
+        <span class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <span class="service-name">Mobile Game<br>Development</span>
+      </label>
+
+      <div class="service-img">
+        <img src="image/what-we-do-1.png" alt="Game controllers">
+      </div>
+
+      <input type="radio" name="service" id="s3" class="service-input">
+      <label for="s3" class="service-card">
+        <span class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-5l-2-3h-4l-2 3H3a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/></svg></span>
+        <span class="service-name">AR/VR<br>Solutions</span>
+      </label>
+
+      <input type="radio" name="service" id="s4" class="service-input">
+      <label for="s4" class="service-card">
+        <span class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="4"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="12" r="2"/></svg></span>
+        <span class="service-name">AR/VR<br>Design</span>
+      </label>
+
+      <div class="service-img">
+        <img src="image/what-we-do-2.png" alt="Game hero character">
+      </div>
+
+      <input type="radio" name="service" id="s5" class="service-input">
+      <label for="s5" class="service-card">
+        <span class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h4M8 9v4M15 10h.01M17 13h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-3.9 3.2L2 15a3 3 0 0 0 5.2 2l1.3-1.5h7l1.3 1.5A3 3 0 0 0 22 15l-.8-6.8A4 4 0 0 0 17.3 5z"/></svg></span>
+        <span class="service-name">PS4 Game<br>Development</span>
+      </label>
+
+      <input type="radio" name="service" id="s6" class="service-input">
+      <label for="s6" class="service-card">
+        <span class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 12l9-5M12 12v10M12 12L3 7"/></svg></span>
+        <span class="service-name">3D<br>Modelings</span>
+      </label>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="logo-marquee">
+  <div class="marquee-line"></div>
+  <div class="marquee-rows">
+    <div class="logo-row to-left">
+      <div class="logo-track">
+      <div class="logo-group">
+        <div class="logo-card"><img src="image/logo-1.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-2.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-3.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-4.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-5.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-6.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-7.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-8.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-9.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-10.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-11.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-12.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div class="logo-group" aria-hidden="true">
+        <div class="logo-card"><img src="image/logo-1.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-2.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-3.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-4.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-5.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-6.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-7.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-8.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-9.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-10.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-11.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-12.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div class="logo-group" aria-hidden="true">
+       <div class="logo-card"><img src="image/logo-1.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-2.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-3.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-4.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-5.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-6.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-7.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-8.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-9.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-10.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-11.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-12.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div class="logo-group" aria-hidden="true">
+       <div class="logo-card"><img src="image/logo-1.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-2.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-3.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-4.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-5.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-6.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-7.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-8.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-9.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-10.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-11.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-12.jpg" alt="" loading="lazy"></div>
+      </div>
+      </div>
+    </div>
+    <div class="logo-row to-right">
+      <div class="logo-track">
+      <div class="logo-group">
+        <div class="logo-card"><img src="image/logo-7.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-8.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-9.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-10.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-11.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-12.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-1.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-2.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-3.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-4.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-5.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-6.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div class="logo-group" aria-hidden="true">
+         <div class="logo-card"><img src="image/logo-7.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-8.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-9.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-10.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-11.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-12.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-1.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-2.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-3.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-4.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-5.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-6.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div class="logo-group" aria-hidden="true">
+         <div class="logo-card"><img src="image/logo-7.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-8.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-9.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-10.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-11.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-12.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-1.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-2.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-3.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-4.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-5.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-6.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div class="logo-group" aria-hidden="true">
+        <div class="logo-card"><img src="image/logo-7.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-8.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-9.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-10.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-11.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-12.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-1.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-2.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-3.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-4.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-5.jpg" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="image/logo-6.jpg" alt="" loading="lazy"></div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="Team-section" class="team-section">
+  <div class="team-container">
+
+    <div class="team-head">
+      <span class="team-eyebrow">Our Team</span>
+      <h2 class="team-title">Our Best Team Members</h2>
+      <p class="team-sub">Meet the professional gamers and experts behind our success</p>
+    </div>
+
+    <div class="team-grid">
+
+      <article class="member" tabindex="0">
+        <div class="member-photo">
+          <img src="image/avatar-1.png" alt="Alex Phantom Chen" loading="lazy">
+          <span class="gray-veil"></span>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">Alex &quot;Phantom&quot; Chen</h3>
+          <p class="member-role">Pro Player - VALORANT</p>
+          <p class="member-achievement">World Champion 2023</p>
+        </div>
+        <span class="member-nick">PHANTOM</span>
+      </article>
+
+      <article class="member" tabindex="0">
+        <div class="member-photo">
+          <img src="image/avatar-2.png" alt="Ali Nova Ahmed" loading="lazy">
+          <span class="gray-veil"></span>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">Ali &quot;Nova&quot; Ahmed</h3>
+          <p class="member-role">Pro Player - League of Legends</p>
+          <p class="member-achievement">MVP 2023 Season</p>
+        </div>
+        <span class="member-nick">NOVA</span>
+      </article>
+
+      <article class="member" tabindex="0">
+        <div class="member-photo">
+          <img src="image/avatar-3.png" alt="Marcus Viper Rodriguez" loading="lazy">
+          <span class="gray-veil"></span>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">Marcus &quot;Viper&quot; Rodriguez</h3>
+          <p class="member-role">Head Coach - CS:GO</p>
+          <p class="member-achievement">5x Major Winner</p>
+        </div>
+        <span class="member-nick">VIPER</span>
+      </article>
+
+      <article class="member" tabindex="0">
+        <div class="member-photo">
+          <img src="image/avatar-4.png" alt="Seif Saga Usama" loading="lazy">
+          <span class="gray-veil"></span>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">Seif &quot;Saga&quot; Usama</h3>
+          <p class="member-role">Strategic Analyst</p>
+          <p class="member-achievement">Data Science Expert</p>
+        </div>
+        <span class="member-nick">SAGA</span>
+      </article>
+
+      <article class="member" tabindex="0">
+        <div class="member-photo">
+          <img src="image/avatar-5.png" alt="Jake Storm Wilson" loading="lazy">
+          <span class="gray-veil"></span>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">Jake &quot;Storm&quot; Wilson</h3>
+          <p class="member-role">Pro Player - Apex Legends</p>
+          <p class="member-achievement">Rising Star 2023</p>
+        </div>
+        <span class="member-nick">STORM</span>
+      </article>
+
+      <article class="member" tabindex="0">
+        <div class="member-photo">
+          <img src="image/avatar-6.png" alt="David Titan Park" loading="lazy">
+          <span class="gray-veil"></span>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">David &quot;Titan&quot; Park</h3>
+          <p class="member-role">Team Captain - Dota 2</p>
+          <p class="member-achievement">The International Winner</p>
+        </div>
+        <span class="member-nick">TITAN</span>
+      </article>
+
+      <article class="member" tabindex="0">
+        <div class="member-photo">
+          <img src="image/avatar-7.png" alt="Khaled Phoenix Ali" loading="lazy">
+          <span class="gray-veil"></span>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">Khaled &quot;Phoenix&quot; Ali</h3>
+          <p class="member-role">Content Creator</p>
+          <p class="member-achievement">2M+ Followers</p>
+        </div>
+        <span class="member-nick">PHOENIX</span>
+      </article>
+
+      <article class="member" tabindex="0">
+        <div class="member-photo">
+          <img src="image/avatar-8.png" alt="Ryan Ghost Miller" loading="lazy">
+          <span class="gray-veil"></span>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">Ryan &quot;Ghost&quot; Miller</h3>
+          <p class="member-role">Team Manager</p>
+          <p class="member-achievement">Operations Lead</p>
+        </div>
+        <span class="member-nick">GHOST</span>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- ===================== Get In Touch ===================== -->
+<section id="Contact-section" class="contact-section">
+  <div class="contact-container">
+
+    <div class="contact-head">
+      <span class="contact-eyebrow">Contact Us</span>
+      <h2 class="contact-title">Get In Touch</h2>
+      <p class="contact-sub">Have questions or need support? We're here to help!</p>
+    </div>
+
+    <div class="contact-grid">
+
+      
+      <div class="contact-left">
+
+        <div class="info-card">
+          <span class="info-icon"><svg><use href="#i-pin"/></svg></span>
+          <div>
+            <h3>Our Location</h3>
+            <p>123 Gaming Street, Esports City, EC 12345</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <span class="info-icon"><svg><use href="#i-phone"/></svg></span>
+          <div>
+            <h3>Phone Number</h3>
+            <p>+1 (555) 123-4567</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <span class="info-icon"><svg><use href="#i-mail"/></svg></span>
+          <div>
+            <h3>Email Address</h3>
+            <p>contact@gamearena.com</p>
+          </div>
+        </div>
+
+        <div class="community-card">
+          <h3>Join Our Community</h3>
+          <p>Connect with us on social media for the latest updates</p>
+          <div class="community-icons">
+            <a href="#" aria-label="Discord"><svg><use href="#i-discord"/></svg></a>
+            <a href="#" aria-label="X"><svg><use href="#i-x"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg><use href="#i-insta"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg><use href="#i-youtube"/></svg></a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- form -->
+      <form class="contact-form" action="#" method="post">
+        <h3>Send us a Message</h3>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="first_name" placeholder="Your first name" required>
+          </div>
+          <div class="field">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="last_name" placeholder="Your last name" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+        </div>
+
+        <div class="field">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option>General Inquiry</option>
+            <option>Technical Support</option>
+            <option>Partnership</option>
+            <option>Feedback</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help you..." required></textarea>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" name="newsletter">
+          <span>Subscribe to our newsletter for gaming updates</span>
+        </label>
+
+        <button type="submit" class="send-btn">
+          Send Message <svg><use href="#i-send"/></svg>
+        </button>
+
+        <div class="form-stats">
+          <div><strong>24/7</strong><span>Support Available</span></div>
+          <div><strong>&lt;1hr</strong><span>Average Response</span></div>
+        </div>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Footer ===================== -->
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="#" class="brand"><svg><use href="#i-gamepad"/></svg> GameArena</a>
+        <p>The ultimate destination for competitive gaming, esports tournaments, and gaming community.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="X"><svg><use href="#i-x"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg><use href="#i-facebook"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg><use href="#i-insta"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg><use href="#i-youtube"/></svg></a>
+          <a href="#" aria-label="Twitch"><svg><use href="#i-twitch"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Games</h4>
+        <ul>
+          <li><a href="#">VALORANT</a></li>
+          <li><a href="#">League of Legends</a></li>
+          <li><a href="#">CS:GO</a></li>
+          <li><a href="#">Dota 2</a></li>
+          <li><a href="#">Apex Legends</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Tournaments</h4>
+        <ul>
+          <li><a href="#">Upcoming Events</a></li>
+          <li><a href="#">Live Matches</a></li>
+          <li><a href="#">Results</a></li>
+          <li><a href="#">Rankings</a></li>
+          <li><a href="#">Schedule</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Bug Reports</a></li>
+          <li><a href="#">Feature Requests</a></li>
+          <li><a href="#">Community Guidelines</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 GameArena. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+</body>
+
+</html>
